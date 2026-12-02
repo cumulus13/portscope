@@ -169,4 +169,4 @@ jobs:
             echo "::error::Repository secret CARGO_REGISTRY_TOKEN is not set"
             exit 1
           fi
-          cargo publish
+          cargo publish --allow-dirty
