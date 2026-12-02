@@ -14,6 +14,9 @@ No PowerShell. No parsing of other tools' output. One static binary.
 
 </div>
 
+
+[![Demo](https://raw.githubusercontent.com/licface15/images/refs/heads/main/portscope/demo.gif)](https://raw.githubusercontent.com/licface15/images/refs/heads/main/portscope/demo.gif)
+
 ---
 
 ## ✨ Why
